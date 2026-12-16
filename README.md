@@ -9,6 +9,7 @@
 | 폴더 | 블로그 | 만드는 곳 |
 |---|---|---|
 | `ny-stock/` | 미국 종목 일일 보고서 (JOBY, IONQ) | 비공개 저장소 NY-Stock |
+| `golf/` | 골프 데이터 분석 (골프존 나스모): 직접 만든 차트와 본인 스윙 사진(얼굴은 흐리게). `golf/<글>/<날짜>/01.png …` | 비공개 저장소 golfzon-nasmo-analysis |
 
 새 블로그를 붙이면 이 표에 한 줄 추가합니다.
 
@@ -24,4 +25,3 @@
 5. **공개 저장소입니다.** 직접 만든 차트 사진만 올립니다. 보고서 원본, 회사 사진, 메일 주소 같은 개인 정보는 올리지 않습니다.
 6. 사진 주소는 이렇게 됩니다:
    `https://raw.githubusercontent.com/jongbae76-debug/stock-img/main/<폴더>/<종목>/<날짜>/01.png`
-- `golf/<글>/01-xxxxxxxx.png …` : 골프 데이터 분석 블로그 사진 (golfzon-nasmo-analysis)
