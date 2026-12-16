@@ -24,3 +24,4 @@
 5. **공개 저장소입니다.** 직접 만든 차트 사진만 올립니다. 보고서 원본, 회사 사진, 메일 주소 같은 개인 정보는 올리지 않습니다.
 6. 사진 주소는 이렇게 됩니다:
    `https://raw.githubusercontent.com/jongbae76-debug/stock-img/main/<폴더>/<종목>/<날짜>/01.png`
+- `golf/<글>/01-xxxxxxxx.png …` : 골프 데이터 분석 블로그 사진 (golfzon-nasmo-analysis)
